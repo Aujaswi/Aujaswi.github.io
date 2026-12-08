@@ -1006,8 +1006,9 @@ summary { display: list-item; }
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  align-items: center;
-  gap: 15px;
+  align-items: flex-start;
+  align-content: center;
+  gap: 18px 12px;
   flex-grow: 1;
 }
 
@@ -1176,6 +1177,50 @@ summary { display: list-item; }
 .experience-desc {
   color: #555;
   line-height: 1.6;
+}
+
+ul.experience-desc {
+  margin: 0;
+  padding-left: 20px;
+}
+
+ul.experience-desc li {
+  margin-bottom: 6px;
+}
+
+ul.experience-desc li::marker {
+  color: var(--accent-coral);
+}
+
+/* Icon badge for organizations without a logo image */
+.logo-badge {
+  width: 50px;
+  height: 50px;
+  margin-bottom: 10px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--accent-coral), var(--accent-coral-dark));
+  color: #fff;
+  font-size: 26px;
+}
+
+/* ===== SKILL LOGOS WITH LABELS ===== */
+.skill {
+  margin: 0;
+  width: 78px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.skill figcaption {
+  font-size: 12.5px;
+  line-height: 1.25;
+  color: #555;
+  text-align: center;
 }
 
 /* ===== PROJECTS SECTION ===== */
