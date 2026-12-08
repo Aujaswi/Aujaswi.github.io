@@ -1399,6 +1399,12 @@ ul.experience-desc li::marker {
   border: 2px solid transparent;
 }
 
+/* A lone last card spans the full row */
+.contact-item:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+  justify-content: center;
+}
+
 .contact-item:hover {
   transform: translateY(-5px);
   box-shadow: 0 10px 30px rgba(249, 115, 22, 0.15);
